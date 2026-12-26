@@ -1,0 +1,22 @@
+# ===== Eclipse / AURIX 工作区缓存（体积大、可自动重建）=====
+.metadata/
+
+# ===== 编译产物 =====
+Debug/
+Release/
+.ads/
+*.o
+*.obj
+*.elf
+*.hex
+*.map
+*.d
+*.launch
+
+# ===== 系统 / 编辑器临时文件 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+*.bak
+*.tmp
+~$*
